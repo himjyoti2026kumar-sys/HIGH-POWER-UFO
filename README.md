@@ -3,7 +3,7 @@
 
 **HIGH POWER** is a fast-paced, twin-stick arcade space shooter where you pilot the last surviving UFO against the Hive. Featuring 15 distinct levels, 15 massive boss fights, and a deep progression system, the entire game is built in a **single HTML file** with **zero external image or audio assets**. Every sprite, particle, and sound wave is generated procedurally via Canvas 2D and the Web Audio API.
 
-🎮 **[Play the Game Live Here]** *(Replace this with your GitHub Pages link once deployed!)*
+🎮 **[Play the Game Live Here]** *(https://himjyoti2026kumar-sys.github.io/HIGH-POWER-UFO/)*
 
 ![Game Banner](https://img.shields.io/badge/Genre-Twin--Stick%20Shooter-cyan?style=for-the-badge) ![Engine](https://img.shields.io/badge/Engine-Canvas2D%20%2B%20WebAudio-orange?style=for-the-badge) ![Assets](https://img.shields.io/badge/External_Assets-ZERO-brightgreen?style=for-the-badge)
 
